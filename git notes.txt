@@ -1,0 +1,28 @@
+git notes
+
+
+git clone  <url> -  for loading GitHub file online
+
+git remote add origin https://github.com/username/repo-name.git
+
+touch filename.format  -  add new file
+open . - open file
+git add <filename> - add to git 
+git commit -m "message" - commit
+git commit -am "message" - add all
+git push - push on GitHub
+
+
+
+git pull -add from git hub
+
+
+<h2>merge conflicts </h2>
+
+
+
+git log -check the history of commit
+
+git reset
+git reset --hard <commit>
+git reset --hard origin/master
